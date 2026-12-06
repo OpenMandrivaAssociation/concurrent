@@ -72,8 +72,8 @@ mkdir -p src/EDU/oswego/cs/dl/util
 mv concurrent src/EDU/oswego/cs/dl/util
 # Build with debug on
 pushd src/EDU/oswego/cs/dl/util/concurrent
-%patch0
-%patch1 -p1
+%patch 0
+%patch 1 -p1
 popd
 sed -i -e 's/..\/sun-u.c.license.pdf/http:\/\/gee.cs.oswego.edu\/dl\/classes\/EDU\/oswego\/cs\/dl\/util\/sun-u.c.license.pdf/' src/EDU/oswego/cs/dl/util/concurrent/intro.html
 
